@@ -3,6 +3,8 @@ name: Publicar en Instagram
 on:
   schedule:
     - cron: "*/20 * * * *"   # mira cada 20 min si ya toca; la hora la decide publicar.py
+  push:
+    paths: ["comprobar.txt"]   # subir este archivo = comprobar el token sin publicar nada
   workflow_dispatch:
     inputs:
       tipo:
@@ -31,7 +33,9 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          case "${{ inputs.tipo }}" in
+          tipo="${{ inputs.tipo }}"
+          if [ "${{ github.event_name }}" = "push" ]; then tipo=comprobar; fi
+          case "$tipo" in
             estadisticas) python estadisticas.py ;;
             comprobar) python publicar.py --comprobar ;;
             reel)     python publicar.py --reel ;;
