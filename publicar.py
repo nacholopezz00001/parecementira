@@ -358,5 +358,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SystemExit as e:   # el motivo, visible en el resumen de GitHub (sin el token: llamar() ya lo tapa)
+        if isinstance(e.code, str):
+            print("::error::" + e.code.replace("\n", " ")[:900])
+        raise
 
