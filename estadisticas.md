@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-22 02:13 UTC
+# Estadísticas — 2026-12-22 03:43 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,5 +6,5 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 12:00 | reel | Michel Lotito, «Monsieur Mangetout», se comió una avioneta C | 3 | 3 | 0 | 1 | 0 | 0 | 3.3 |
+| 2026-12-21 12:00 | reel | Michel Lotito, «Monsieur Mangetout», se comió una avioneta C | 8 | 4 | 0 | 1 | 0 | 0 | 5.0 |
 
