@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-24 12:35 UTC
+# Estadísticas — 2026-12-24 14:12 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,8 +6,8 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 12:35 | reel | Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui | 0 | 0 | 0 | 1 | 0 | 0 | 0.0 |
-| 2026-12-23 13:38 | reel | Violet Jessop, camarera y enfermera, estuvo a bordo de los 3 | 6 | 6 | 0 | 1 | 0 | 0 | 4.8 |
+| 2026-12-24 12:35 | reel | Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui | 28 | 23 | 0 | 1 | 0 | 0 | 11.0 |
+| 2026-12-23 13:38 | reel | Violet Jessop, camarera y enfermera, estuvo a bordo de los 3 | 8 | 7 | 0 | 1 | 0 | 0 | 4.6 |
 | 2026-12-22 11:24 | reel | Roy Sullivan, guardabosques del Parque Nacional Shenandoah ( | 122 | 108 | 1 | 1 | 0 | 0 | 9.9 |
 | 2026-12-21 12:00 | reel | Michel Lotito, «Monsieur Mangetout», se comió una avioneta C | 8 | 5 | 0 | 1 | 0 | 0 | 9.4 |
 
