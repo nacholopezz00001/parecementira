@@ -1,11 +1,12 @@
-# Estadísticas — 2026-12-26 11:18 UTC
+# Estadísticas — 2026-12-26 12:44 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
-@parecementira5: 0 seguidores, 5 publicaciones
+@parecementira5: 0 seguidores, 6 publicaciones
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 12:43 | reel | Juliane Koepcke tenía 17 años cuando el vuelo 508 de LANSA f | 0 | 0 | 0 | 1 | 0 | 0 | 0.0 |
 | 2026-12-25 12:12 | reel | Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje  | 43 | 38 | 1 | 1 | 0 | 0 | 10.1 |
 | 2026-12-24 12:35 | reel | Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui | 39 | 35 | 0 | 1 | 0 | 0 | 7.6 |
 | 2026-12-23 13:38 | reel | Violet Jessop, camarera y enfermera, estuvo a bordo de los 3 | 8 | 7 | 0 | 1 | 0 | 0 | 4.6 |
