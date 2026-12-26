@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-26 04:21 UTC
+# Estadísticas — 2026-12-26 05:17 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,7 +6,7 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 12:12 | reel | Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje  | 34 | 28 | 1 | 1 | 0 | 0 | 11.5 |
+| 2026-12-25 12:12 | reel | Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje  | 38 | 33 | 1 | 1 | 0 | 0 | 11.1 |
 | 2026-12-24 12:35 | reel | Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui | 39 | 35 | 0 | 1 | 0 | 0 | 7.6 |
 | 2026-12-23 13:38 | reel | Violet Jessop, camarera y enfermera, estuvo a bordo de los 3 | 8 | 7 | 0 | 1 | 0 | 0 | 4.6 |
 | 2026-12-22 11:24 | reel | Roy Sullivan, guardabosques del Parque Nacional Shenandoah ( | 122 | 108 | 1 | 1 | 0 | 0 | 9.9 |
