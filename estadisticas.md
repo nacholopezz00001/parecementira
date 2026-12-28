@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-28 08:18 UTC
+# Estadísticas — 2026-12-28 09:21 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,7 +6,7 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 11:42 | reel | Phineas Gage, capataz de obras del ferrocarril, 13 de septie | 46 | 38 | 0 | 1 | 0 | 0 | 9.4 |
+| 2026-12-27 11:42 | reel | Phineas Gage, capataz de obras del ferrocarril, 13 de septie | 46 | 39 | 0 | 1 | 0 | 0 | 9.4 |
 | 2026-12-26 12:43 | reel | Juliane Koepcke tenía 17 años cuando el vuelo 508 de LANSA f | 21 | 18 | 0 | 1 | 0 | 0 | 9.0 |
 | 2026-12-25 12:12 | reel | Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje  | 43 | 38 | 1 | 1 | 0 | 0 | 10.1 |
 | 2026-12-24 12:35 | reel | Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui | 39 | 35 | 0 | 1 | 0 | 0 | 7.6 |
