@@ -1,14 +1,32 @@
 {
- "generado": "2026-12-28 10:28 UTC",
+ "generado": "2026-12-28 11:35 UTC",
  "perfil": {
   "id": "17841438246305912",
   "followers_count": 0,
-  "media_count": 7,
+  "media_count": 8,
   "username": "parecementira5"
  },
  "error_perfil": null,
  "error_medias": null,
  "publicaciones": [
+  {
+   "fecha": "2026-12-28T11:34:43+0000",
+   "tipo": "reel",
+   "texto": "Anatoli Bugorski, físico del Instituto de Física de Altas En",
+   "enlace": "https://www.instagram.com/reel/DhfZ977hd8U/",
+   "me_gusta": 0,
+   "comentarios": 1,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0,
+   "aviso": null
+  },
   {
    "fecha": "2026-12-27T11:42:24+0000",
    "tipo": "reel",
@@ -16,15 +34,15 @@
    "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
    "me_gusta": 0,
    "comentarios": 1,
-   "views": 47,
-   "reach": 40,
+   "views": 48,
+   "reach": 41,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 9271,
-   "ig_reels_video_view_total_time": 370868,
+   "ig_reels_avg_watch_time": 9125,
+   "ig_reels_video_view_total_time": 374125,
    "aviso": null
   },
   {
