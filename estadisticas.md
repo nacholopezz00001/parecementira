@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-29 15:25 UTC
+# Estadísticas — 2026-12-29 16:24 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,7 +6,7 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 11:25 | reel | Mauro Prosperi, policía y pentatleta italiano, Marathon des  | 119 | 103 | 0 | 1 | 0 | 0 | 9.9 |
+| 2026-12-29 11:25 | reel | Mauro Prosperi, policía y pentatleta italiano, Marathon des  | 120 | 105 | 0 | 1 | 0 | 0 | 9.8 |
 | 2026-12-28 11:34 | reel | Anatoli Bugorski, físico del Instituto de Física de Altas En | 4 | 4 | 0 | 1 | 0 | 0 | 33.1 |
 | 2026-12-27 11:42 | reel | Phineas Gage, capataz de obras del ferrocarril, 13 de septie | 48 | 41 | 0 | 1 | 0 | 0 | 9.1 |
 | 2026-12-26 12:43 | reel | Juliane Koepcke tenía 17 años cuando el vuelo 508 de LANSA f | 21 | 18 | 0 | 1 | 0 | 0 | 9.0 |
