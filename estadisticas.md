@@ -1,4 +1,4 @@
-# Estadísticas — 2026-12-30 13:35 UTC
+# Estadísticas — 2026-12-30 15:23 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,7 +6,7 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30 12:10 | reel | Poon Lim, camarero del mercante británico SS Benlomond, hund | 100 | 87 | 0 | 1 | 0 | 0 | 13.1 |
+| 2026-12-30 12:10 | reel | Poon Lim, camarero del mercante británico SS Benlomond, hund | 113 | 103 | 0 | 1 | 0 | 0 | 11.9 |
 | 2026-12-29 11:25 | reel | Mauro Prosperi, policía y pentatleta italiano, Marathon des  | 121 | 106 | 0 | 1 | 0 | 0 | 10.1 |
 | 2026-12-28 11:34 | reel | Anatoli Bugorski, físico del Instituto de Física de Altas En | 4 | 4 | 0 | 1 | 0 | 0 | 33.1 |
 | 2026-12-27 11:42 | reel | Phineas Gage, capataz de obras del ferrocarril, 13 de septie | 48 | 41 | 0 | 1 | 0 | 0 | 9.1 |
