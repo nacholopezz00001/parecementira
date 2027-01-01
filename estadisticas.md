@@ -1,11 +1,12 @@
-# Estadísticas — 2027-01-01 10:25 UTC
+# Estadísticas — 2027-01-01 11:21 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
-@parecementira5: 0 seguidores, 11 publicaciones
+@parecementira5: 0 seguidores, 12 publicaciones
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
+| 2027-01-01 11:20 | reel | La gran inundación de melaza de Boston, 15 de enero de 1919, | 0 | 0 | 0 | 1 | 0 | 0 | 0.0 |
 | 2026-12-31 11:21 | reel | La «Gran Guerra del Emú», Australia Occidental, noviembre-di | 104 | 103 | 0 | 1 | 0 | 0 | 6.6 |
 | 2026-12-30 12:10 | reel | Poon Lim, camarero del mercante británico SS Benlomond, hund | 113 | 103 | 0 | 1 | 0 | 0 | 11.9 |
 | 2026-12-29 11:25 | reel | Mauro Prosperi, policía y pentatleta italiano, Marathon des  | 121 | 106 | 0 | 1 | 0 | 0 | 10.1 |
