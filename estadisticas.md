@@ -1,4 +1,4 @@
-# Estadísticas — 2027-01-02 15:21 UTC
+# Estadísticas — 2027-01-02 16:47 UTC
 
 Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no se pueden leer.
 
@@ -6,7 +6,7 @@ Token: tipo Facebook, empieza por «EAA». Es de: Parece Mentira. Permisos: no s
 
 | Fecha | Tipo | Publicación | Visitas | Alcance | Me gusta | Coment. | Compart. | Guard. | Visionado medio (s) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2027-01-02 12:43 | reel | Juan Pujol García, «Garbo» (Barcelona, 1912) 🕵️ | 186 | 138 | 4 | 1 | 0 | 0 | 18.4 |
+| 2027-01-02 12:43 | reel | Juan Pujol García, «Garbo» (Barcelona, 1912) 🕵️ | 226 | 180 | 4 | 1 | 0 | 0 | 16.2 |
 | 2027-01-01 11:20 | reel | La gran inundación de melaza de Boston, 15 de enero de 1919, | 16 | 16 | 0 | 1 | 0 | 0 | 4.7 |
 | 2026-12-31 11:21 | reel | La «Gran Guerra del Emú», Australia Occidental, noviembre-di | 104 | 103 | 0 | 1 | 0 | 0 | 6.6 |
 | 2026-12-30 12:10 | reel | Poon Lim, camarero del mercante británico SS Benlomond, hund | 113 | 103 | 0 | 1 | 0 | 0 | 11.9 |
