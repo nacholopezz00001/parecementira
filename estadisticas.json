@@ -1,14 +1,32 @@
 {
- "generado": "2027-01-02 11:19 UTC",
+ "generado": "2027-01-02 12:43 UTC",
  "perfil": {
   "id": "17841438246305912",
   "followers_count": 0,
-  "media_count": 12,
+  "media_count": 13,
   "username": "parecementira5"
  },
  "error_perfil": null,
  "error_medias": null,
  "publicaciones": [
+  {
+   "fecha": "2027-01-02T12:43:10+0000",
+   "tipo": "reel",
+   "texto": "Juan Pujol García, «Garbo» (Barcelona, 1912) 🕵️",
+   "enlace": "https://www.instagram.com/reel/DhsZzAzypfx/",
+   "me_gusta": 0,
+   "comentarios": 1,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0,
+   "aviso": null
+  },
   {
    "fecha": "2027-01-01T11:20:57+0000",
    "tipo": "reel",
@@ -17,14 +35,14 @@
    "me_gusta": 0,
    "comentarios": 1,
    "views": 16,
-   "reach": 15,
+   "reach": 16,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4917,
-   "ig_reels_video_view_total_time": 78674,
+   "ig_reels_avg_watch_time": 4724,
+   "ig_reels_video_view_total_time": 80321,
    "aviso": null
   },
   {
